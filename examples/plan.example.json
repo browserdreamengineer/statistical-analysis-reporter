@@ -1,0 +1,15 @@
+{
+  "question": "EXAMPLE (synthetic data): do the three species differ in mean sepal length?",
+  "design": "independent_groups",
+  "outcome": "SepalLength",
+  "group": "Species",
+  "group_order": ["setosa", "versicolor", "virginica"],
+  "units": {"SepalLength": "cm", "SepalWidth": "cm", "PetalLength": "cm", "PetalWidth": "cm"},
+  "alpha": 0.05,
+  "correction": "holm",
+  "family_outcomes": ["SepalLength", "SepalWidth", "PetalLength", "PetalWidth"],
+  "duplicate_policy": "flag_only",
+  "outlier_policy": "sensitivity",
+  "seed": 20240601,
+  "n_boot": 400
+}
